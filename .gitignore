@@ -1,0 +1,35 @@
+out/
+
+# Cert
+security/artisanrom_ota.x509.pem
+security/artisanrom_ota.pk8
+security/artisanrom_platform.x509.pem
+security/artisanrom_platform.pk8
+
+# MacOS files
+*.DS_Store
+
+# Windows files
+*.ini
+
+# WSL files
+*.Identifier
+
+#
+# We don't want to ignore the following even if they are dot-files
+#
+!.gitattributes
+!.gitignore
+!.gitmodules
+
+# Diagnostics/session records belong outside the source checkout (AGENTS.md).
+/docs/exynos9820-*
+/doc/exynos9820-*
+/device-diag-*/
+/s10-tombstones/
+/fs-evidence.*/
+/f2fs-evidence.*/
+/gzd7-functions.*/
+__pycache__/
+*.py[cod]
+/external/libvintf/
