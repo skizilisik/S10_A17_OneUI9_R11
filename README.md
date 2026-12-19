@@ -9,7 +9,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-GPLv3-64748b?style=for-the-badge" alt="GNU GPL version 3"></a>
   </p>
   <p>
-    <a href="https://github.com/skizilisik/YuROM-Ultra"><strong>GitHub Repository</strong></a>
+    <a href="https://github.com/skizilisik/S10_A17_OneUI9_R11"><strong>GitHub Repository</strong></a>
     &nbsp;Â·&nbsp; <a href="MODS.md">Our modifications (MODS.md)</a>
     &nbsp;Â·&nbsp; <a href="RELEASE.md">Installation guide</a>
     &nbsp;Â·&nbsp; <a href="RELEASE_NOTES.md">Release notes</a>
@@ -58,7 +58,7 @@ KernelSU-Next `3.4.2` backport patches and shipping `.config` files under
 ## Downloads
 
 Releases of this fork are published on
-[github.com/skizilisik/YuROM-Ultra/releases](https://github.com/skizilisik/YuROM-Ultra/releases)
+[github.com/skizilisik/S10_A17_OneUI9_R11/releases](https://github.com/skizilisik/S10_A17_OneUI9_R11/releases)
 together with the OTA manifest used by the in-ROM updater.
 
 Upstream releases (original YuROM Ultra) remain at
