@@ -1,0 +1,10 @@
+﻿{
+  "schema": 1,
+  "generated_utc": 1797686189,
+  "devices": {
+    "beyond1lte": {
+      "codename": "beyond1lte",
+      "releases": []
+    }
+  }
+}
