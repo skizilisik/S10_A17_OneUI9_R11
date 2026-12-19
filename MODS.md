@@ -1,9 +1,9 @@
-# YuROM Ultra - S10 Modifications
+﻿# YuROM Ultra - S10 Modifications
 
 Derivative work based on [YuROM Ultra](https://github.com/yuefdev/YuROM-Ultra) by yuefdev,
 adapted and maintained for the Samsung Galaxy S10 (SM-G973F, beyond1lte).
 
-- **Maintainer:** Selcuk
+- **Maintainer:** MiCR0
 - **Email:** selcukk@live.com
 - **GitHub:** [github.com/skizilisik](https://github.com/skizilisik)
 

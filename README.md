@@ -1,7 +1,7 @@
-<div align="center">
-  <h1>YuROM Ultra · S10</h1>
-  <p><strong>One UI 9 · Android 17 · Exynos Galaxy S10 Series</strong></p>
-  <p>Maintained fork of <a href="https://github.com/yuefdev/YuROM-Ultra">YuROM Ultra</a> by yuefdev, adapted and maintained for SM-G973F (beyond1lte) by Selcuk.</p>
+﻿<div align="center">
+  <h1>YuROM Ultra Â· S10</h1>
+  <p><strong>One UI 9 Â· Android 17 Â· Exynos Galaxy S10 Series</strong></p>
+  <p>Maintained fork of <a href="https://github.com/yuefdev/YuROM-Ultra">YuROM Ultra</a> by yuefdev, adapted and maintained for SM-G973F (beyond1lte) by MiCR0.</p>
   <p><strong>This fork targets only the Galaxy S10 (SM-G973F / beyond1lte).</strong> S10e and S10+ are not targets of this fork - use upstream YuROM Ultra for those.</p>
   <p>
     <img src="https://img.shields.io/badge/One_UI-9-2563eb?style=for-the-badge" alt="One UI 9">
@@ -10,10 +10,10 @@
   </p>
   <p>
     <a href="https://github.com/skizilisik/YuROM-Ultra"><strong>GitHub Repository</strong></a>
-    &nbsp;·&nbsp; <a href="MODS.md">Our modifications (MODS.md)</a>
-    &nbsp;·&nbsp; <a href="RELEASE.md">Installation guide</a>
-    &nbsp;·&nbsp; <a href="RELEASE_NOTES.md">Release notes</a>
-    &nbsp;·&nbsp; <a href="kernel/exynos9820-r37/README.md">Kernel sources (GPLv2)</a>
+    &nbsp;Â·&nbsp; <a href="MODS.md">Our modifications (MODS.md)</a>
+    &nbsp;Â·&nbsp; <a href="RELEASE.md">Installation guide</a>
+    &nbsp;Â·&nbsp; <a href="RELEASE_NOTES.md">Release notes</a>
+    &nbsp;Â·&nbsp; <a href="kernel/exynos9820-r37/README.md">Kernel sources (GPLv2)</a>
   </p>
 </div>
 
@@ -21,7 +21,7 @@
 
 ## Maintainer
 
-- **Developer:** Selcuk
+- **Developer:** MiCR0
 - **Email:** selcukk@live.com
 - **GitHub:** [github.com/skizilisik](https://github.com/skizilisik)
 
