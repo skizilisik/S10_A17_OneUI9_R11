@@ -25,7 +25,7 @@ built and verified on a real SM-G973F unless marked as pending.
 | 5 | KernelSU allowlist | `ksunext` added to the priv-app allowlist entry so system scanning does not drop the manager. | Verified |
 | 6 | PIF | Play Integrity Fix spoof defaults to OFF (`persist.sys.unica.pif=false`) because it conflicts with AlwaysStrong. Toggle stays available under Settings -> YuROM Ultra. | Verified |
 | 7 | Weather / location | SamsungWeather 1.7.40.35 and SLocation 2.2.78 kept at the expected versions. | Verified |
-| 8 | Secure Folder | SecureFolder embedded as `/system/priv-app` together with its Knox permission/config XMLs. Creates its Knox container (user 150, separate lock challenge) and enforces the lock pattern on entry. Direct data-app install was rejected (`INSTALL_FAILED_REJECTED_BY_BUILDTYPE`). | Verified |
+| 8 | Secure Folder | SecureFolder was **not present** in the upstream build (only the Knox permission XMLs existed in the tree). We embedded the S26 SecureFolder APK as `/system/priv-app` together with those Knox permission/config XMLs. It now creates its Knox container (user 150, separate lock challenge) and enforces the lock pattern on entry. Direct data-app install was rejected (`INSTALL_FAILED_REJECTED_BY_BUILDTYPE`). | Verified |
 
 ## Installer / package fixes
 
