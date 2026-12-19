@@ -7,6 +7,10 @@ adapted and maintained for the Samsung Galaxy S10 (SM-G973F, beyond1lte).
 - **Email:** selcukk@live.com
 - **GitHub:** [github.com/skizilisik](https://github.com/skizilisik)
 
+This fork targets ONLY the Galaxy S10 (SM-G973F / beyond1lte). S10e (SM-G970F)
+and S10+ (SM-G975F) are not targets of this fork - use upstream YuROM Ultra
+for those devices.
+
 This document lists the changes made on top of upstream. Everything below was
 built and verified on a real SM-G973F unless marked as pending.
 
