@@ -1,10 +1,90 @@
 {
   "schema": 1,
-  "generated_utc": 1797686189,
+  "generated_utc": 1797690129,
   "devices": {
-    "beyond1lte": {
+    "SM-G973F": {
       "codename": "beyond1lte",
-      "releases": []
+      "releases": [
+        {
+          "id": "T1",
+          "kind": "full-multipart",
+          "channel": "stable",
+          "rom": "S10_A17_OneUI9_R10",
+          "version": "v35-r37",
+          "revision": "r10",
+          "version_code": 37010,
+          "build_date_utc": 1797690129,
+          "security_patch": "2026-08-05",
+          "format_data_required": true,
+          "ors_post_wipe_cache": true,
+          "installer_file": "YuROM_Ultra_V35_R37_SM-G973F_r10_custom_INSTALLER.zip",
+          "files": [
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_custom_INSTALLER.zip",
+              "role": "installer",
+              "bytes": 15362601,
+              "sha256": "ae864c88d503d04df8b41e32697fe9f6c4a0d7cf6be6827156023983baa77e4c",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_custom_INSTALLER.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_1of6.zip",
+              "role": "data_part",
+              "bytes": 1073807626,
+              "sha256": "7dcef04dcfd225e86e49f788740011c7d9dd7d5fb82990f9f18720cc0dd606cd",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_1of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_2of6.zip",
+              "role": "data_part",
+              "bytes": 1073741968,
+              "sha256": "d76376bb6333c69351e7e6ab441049fb85f85342f2bc471c9ecf50b2c90f126d",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_2of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_3of6.zip",
+              "role": "data_part",
+              "bytes": 1073741968,
+              "sha256": "748f1cfc7feb1dd2a4d96260ffd418b223a441d1840ab7e83b18d48566d05429",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_3of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_4of6.zip",
+              "role": "data_part",
+              "bytes": 1073741968,
+              "sha256": "b235814808ac16a78a2893fa86efefec6352685c845afb26dba24d5716c276ff",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_4of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_5of6.zip",
+              "role": "data_part",
+              "bytes": 1527726346,
+              "sha256": "02cdec28648a7261c4f0f1482723e4eff4f957c81c8c547c3e9a394af230e879",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_5of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_6of6.zip",
+              "role": "data_part",
+              "bytes": 575160161,
+              "sha256": "51be904b79ab4af60110c9232eac05344036c236bdb0dc26af646b66ff02bc2e",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_6of6.zip"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }
