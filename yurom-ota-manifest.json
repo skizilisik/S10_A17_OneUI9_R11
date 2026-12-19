@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": 1797690129,
+  "generated_utc": 1797715311,
   "devices": {
     "SM-G973F": {
       "codename": "beyond1lte",
@@ -80,6 +80,85 @@
               "sha256": "51be904b79ab4af60110c9232eac05344036c236bdb0dc26af646b66ff02bc2e",
               "urls": [
                 "https://github.com/skizilisik/YuROM-Ultra/releases/download/T1/YuROM_Ultra_V35_R37_SM-G973F_r10_DATA_6of6.zip"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "S1",
+          "kind": "full-multipart",
+          "channel": "stable",
+          "rom": "S10_A17_OneUI9_R10",
+          "version": "v35-r37",
+          "revision": "r10",
+          "version_code": 37011,
+          "build_date_utc": 1797715310,
+          "security_patch": "2026-08-05",
+          "format_data_required": true,
+          "ors_post_wipe_cache": true,
+          "installer_file": "S10_A17_OneUI9_R10-S1_SM-G973F_INSTALLER.zip",
+          "files": [
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_INSTALLER.zip",
+              "role": "installer",
+              "bytes": 15370648,
+              "sha256": "e4eb5e3fb0d984505ffd18f667f313622feae3635e351b1f9f446e77e260f42b",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_INSTALLER.zip"
+              ]
+            },
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_DATA_1of6.zip",
+              "role": "data_part",
+              "bytes": 929601855,
+              "sha256": "8ac28ea16ee2db5bfcf16209e38dcf1e906c807a340172393ca44f5781ddf2c4",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_1of6.zip"
+              ]
+            },
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_DATA_2of6.zip",
+              "role": "data_part",
+              "bytes": 941872271,
+              "sha256": "59f121febf97985593c90dc26eb6f4770f0e1430d037c5ce8890a1dc2c64d734",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_2of6.zip"
+              ]
+            },
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_DATA_3of6.zip",
+              "role": "data_part",
+              "bytes": 985147610,
+              "sha256": "2ece371cf76c4be4f331d1fb6a403e517aa59433faea82c6898e1f4728c81a66",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_3of6.zip"
+              ]
+            },
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_DATA_4of6.zip",
+              "role": "data_part",
+              "bytes": 931323392,
+              "sha256": "10d1507ef223188847200d478251a7ac9193f30c9d9f3abc6e5e9b607cb7c7f4",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_4of6.zip"
+              ]
+            },
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_DATA_5of6.zip",
+              "role": "data_part",
+              "bytes": 1275460703,
+              "sha256": "b514cfe76aa0006c1f16fb92685df621d906e0070e0e761dd9afd73c4b71bdfd",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_5of6.zip"
+              ]
+            },
+            {
+              "name": "S10_A17_OneUI9_R10-S1_SM-G973F_DATA_6of6.zip",
+              "role": "data_part",
+              "bytes": 575315983,
+              "sha256": "9ddb421c53753aecc058c68a2439057f8e8380f5a5181578d86f94f51f94282f",
+              "urls": [
+                "https://github.com/skizilisik/YuROM-Ultra/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_6of6.zip"
               ]
             }
           ]
