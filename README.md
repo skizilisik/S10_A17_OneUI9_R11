@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>YuROM Ultra Â· S10</h1>
+  <h1>S10_A17_OneUI9_R10</h1>
   <p><strong>One UI 9 Â· Android 17 Â· Exynos Galaxy S10 Series</strong></p>
   <p>Maintained fork of <a href="https://github.com/yuefdev/YuROM-Ultra">YuROM Ultra</a> by yuefdev, adapted and maintained for SM-G973F (beyond1lte) by MiCR0.</p>
   <p><strong>This fork targets only the Galaxy S10 (SM-G973F / beyond1lte).</strong> S10e and S10+ are not targets of this fork - use upstream YuROM Ultra for those.</p>
