@@ -32,6 +32,18 @@ EFS, keystorage, keydata, keyrefuge, persistent, param, radio, boot, recovery, d
 3. Flash `Exynos9820_Cleaner_ext4.zip`.
 4. Format Data in TWRP (ext4), then install the ROM package as usual.
 
+## First installation order
+
+The repartition is a ONE-TIME step at first installation. The exact order:
+
+1. `Exynos9820_Repartition_9GB.zip` - rewrites the partition table (auto-reboots to recovery)
+2. `Exynos9820_Cleaner_ext4.zip` - formats the new partitions (userdata as ext4)
+3. Format Data in TWRP
+4. ROM INSTALLER zip (with all DATA parts beside it)
+5. Reboot
+
+After this, the layout is permanent: later ROM installs are just Format Data -> INSTALLER -> reboot.
+
 ## Warnings
 
 - **All data is destroyed.** GPT is rewritten; restoring the stock layout needs stock firmware + Odin (repartition).
