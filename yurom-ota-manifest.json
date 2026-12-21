@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": 1797715311,
+  "generated_utc": 1797831631,
   "devices": {
     "SM-G973F": {
       "codename": "beyond1lte",
@@ -159,6 +159,85 @@
               "sha256": "9ddb421c53753aecc058c68a2439057f8e8380f5a5181578d86f94f51f94282f",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S1/S10_A17_OneUI9_R10-S1_SM-G973F_DATA_6of6.zip"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "kind": "full-multipart",
+          "channel": "stable",
+          "rom": "S10_A17_OneUI9_R11",
+          "version": "v35-r37",
+          "revision": "r11",
+          "version_code": 37011,
+          "build_date_utc": 1797831631,
+          "security_patch": "2026-08-05",
+          "format_data_required": true,
+          "ors_post_wipe_cache": true,
+          "installer_file": "YuROM_Ultra_V35_R37_SM-G973F_r11_INSTALLER.zip",
+          "files": [
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_INSTALLER.zip",
+              "role": "installer",
+              "bytes": 13570,
+              "sha256": "5bf3565d6178d751a0718e0839585b2486a8835afab5ed925c22b5b7907e4349",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_INSTALLER.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_1of6.zip",
+              "role": "data_part",
+              "bytes": 930132564,
+              "sha256": "f0dab4c5132972dce6528783c3c6c24307075120ed3a7f468b6d2dde51255e0f",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_1of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_2of6.zip",
+              "role": "data_part",
+              "bytes": 941868932,
+              "sha256": "3b921859182b0f1a241170462d22622e0fe041f3e0117adb900686598d4acae4",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_2of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_3of6.zip",
+              "role": "data_part",
+              "bytes": 985441964,
+              "sha256": "9c975a3a8aa2e6d5db03f3f5ec2b58ecc6614e052f06d69e2e2e894cbe1ea484",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_3of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_4of6.zip",
+              "role": "data_part",
+              "bytes": 929241202,
+              "sha256": "72796de11de6dae175fcac9886bb83380c532520d40ef45f4a2d2842bbeb1292",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_4of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_5of6.zip",
+              "role": "data_part",
+              "bytes": 1478571895,
+              "sha256": "4b0bc11a298c8268f65e3102e028bdc0e8f395072dfc57a7722c1e2acd3e5170",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_5of6.zip"
+              ]
+            },
+            {
+              "name": "YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_6of6.zip",
+              "role": "data_part",
+              "bytes": 575265310,
+              "sha256": "0a0951ae2aded5118d8034c393be62c498cd8a79a77c27705a7e2908cf15fb0b",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S4/YuROM_Ultra_V35_R37_SM-G973F_r11_DATA_6of6.zip"
               ]
             }
           ]
