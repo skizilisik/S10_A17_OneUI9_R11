@@ -41,3 +41,15 @@ System image is rebuilt from the upstream r11 image; only the items below are ch
 ## Pending
 
 - HashTagService (`com.samsung.android.service.tagservice`) - next build (object-selection test)
+
+## Optional tools - first-install repartition (TWRP)
+
+Only needed ONCE, on the first installation, before the ROM. Not needed for later installs (the GPT layout is permanent).
+
+| File | sha256 | What it does |
+|---|---|---|
+| `Exynos9820_Repartition_9GB.zip` | `bd36f520...7781c` | Rewrites the GPT: system 5.7 GB -> **9 GB**, vendor 1.5 GiB, product 1.5 GiB, userdata rest. Auto-reboots recovery. |
+| `Exynos9820_Cleaner_ext4.zip` | `266da76f...1d821` | Formats the recreated partitions; userdata as **ext4** (required by the INSTALLER). README inside the zip. |
+
+Install order (TWRP): 1) `Exynos9820_Repartition_9GB.zip` -> 2) `Exynos9820_Cleaner_ext4.zip` -> 3) Format Data -> 4) ROM INSTALLER -> 5) Reboot.
+Full guide: `REPARTITION_9GB.md` in this repository. WARNING: destroys all data; restoring the stock layout requires stock firmware + Odin.
