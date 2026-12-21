@@ -24,3 +24,13 @@ r12 upstream already contains most of our previous fixes (OCR `T` mode with offi
 
 TWRP clean install: Format Data, copy all DATA zips + INSTALLER to the device, install the INSTALLER zip.
 The 9 GB repartition layout is already applied on the test device (`REPARTITION_9GB.md`); the package itself fits the stock layout too.
+
+## Root (optional) - KernelSU-Next 3.4.2
+
+| File | Version | Use |
+|---|---|---|
+| `KernelSU-Next_3.4.2_SM-G973F_r12_boot_Apply.zip` | KSU-Next 3.4.2 (r12 boot) | Flash in TWRP to enable root |
+| `KernelSU-Next_3.4.2_SM-G973F_r12_boot_Revert.zip` | KSU-Next 3.4.2 (r12) | Flash in TWRP to return to clean boot |
+| `KernelSU-Next_Manager_3.4.2_33355.apk` | Manager 3.4.2 (33355) | Install as a normal APK |
+
+After flashing the Apply zip, install the Manager APK and open it once. Modules (Zygisk Next 1.5.3, AlwaysStrong 1.0.6.1) can then be installed from the Manager and activate on the next reboot.
