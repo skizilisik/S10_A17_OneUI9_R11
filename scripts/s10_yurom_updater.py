@@ -19,7 +19,7 @@ from s10_models import MODELS, digest
 
 PACKAGE = "com.yurom.updater"
 BRAND = "YuROM Ultra"
-GITHUB = "https://github.com/yuefdev"
+GITHUB = "https://github.com/skizilisik"
 
 APK_REL = "priv-app/YuROMUpdater/YuROMUpdater.apk"
 PRIVAPP_PERMS_REL = "etc/permissions/privapp-permissions-com.yurom.updater.xml"
