@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": 1797925609,
+  "generated_utc": 1797946390,
   "devices": {
     "SM-G973F": {
       "codename": "beyond1lte",
@@ -329,7 +329,7 @@
           "version": "v35-r37",
           "revision": "r12",
           "version_code": 37016,
-          "build_date_utc": 1797925609,
+          "build_date_utc": 1797946390,
           "security_patch": "2026-08-05",
           "format_data_required": true,
           "ors_post_wipe_cache": true,
@@ -338,8 +338,8 @@
             {
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_INSTALLER.zip",
               "role": "installer",
-              "bytes": 273460,
-              "sha256": "d9dab78e560651c6e47bcbb6e1111ff26aec3e657fbe5119aacce7c9834cd3f8",
+              "bytes": 273463,
+              "sha256": "8cd56af92ab119ce1d03beb971e94a5e95594b7b52d3066a2a34c05a0eebd305",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_INSTALLER.zip"
               ]
@@ -347,8 +347,8 @@
             {
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_1of6.zip",
               "role": "data_part",
-              "bytes": 928886585,
-              "sha256": "408af84356a78f766355fc57c04ac806083501aef19edfcbf8a5c6ec494a749b",
+              "bytes": 928881376,
+              "sha256": "db644df6f3608538d635b02782498175064b9dde105ea2e1edeab7a564ab3bbf",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_1of6.zip"
               ]
@@ -356,8 +356,8 @@
             {
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_2of6.zip",
               "role": "data_part",
-              "bytes": 942962042,
-              "sha256": "b39165c9b4c9e9a82fd71eb94b25bffd48113d679ed4db4bc8a0de0bd3da57af",
+              "bytes": 942969887,
+              "sha256": "c5f78142514d96911855bce0550fb529a88e0d967c3820b075d59ca6ec9b2448",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_2of6.zip"
               ]
@@ -366,7 +366,7 @@
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_3of6.zip",
               "role": "data_part",
               "bytes": 998524401,
-              "sha256": "d14454084cc2a28e953ff5e74d7edb9aa00c26e2f8baf3a6fe1a1da27253a8f1",
+              "sha256": "e366e45e433860b33070b4562a129c3ca743870fa9c4f0b4a4976bba674c2fe8",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_3of6.zip"
               ]
@@ -374,8 +374,8 @@
             {
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_4of6.zip",
               "role": "data_part",
-              "bytes": 914951613,
-              "sha256": "e90c6b5b6318e8ea8caa26518fdeb722ace37b2176b017a31587aa4c33ebb0f2",
+              "bytes": 914867502,
+              "sha256": "5bc278292aba37b399d972e45f1a87d6e7e2984f383a3e5d72869606a905e6f4",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_4of6.zip"
               ]
@@ -383,8 +383,8 @@
             {
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_5of6.zip",
               "role": "data_part",
-              "bytes": 1308164657,
-              "sha256": "74a1073f6899f0fcd10b56590872e8d51c3f72b0702869dc623f2e8b54dca311",
+              "bytes": 1310351885,
+              "sha256": "219551ac3547236b161903514212bcd7a53939f84f6b752aa4f53ed412cf5fa3",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_5of6.zip"
               ]
@@ -393,7 +393,7 @@
               "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_6of6.zip",
               "role": "data_part",
               "bytes": 576839993,
-              "sha256": "bee24a6cb5f4ac92ddd6633d602a7abbdb64852845e34886166e7c846f94cc8a",
+              "sha256": "7e732217f7e4b115d7fbb245ac1caba198b9c3d89b0074afe026e66f07b9bd11",
               "urls": [
                 "https://github.com/skizilisik/S10_A17_OneUI9_R11/releases/download/S6/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_6of6.zip"
               ]
