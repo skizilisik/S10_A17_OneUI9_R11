@@ -1,4 +1,4 @@
-# S10_A17_OneUI9_R11 - S6 (R12.MiCR0.S6)
+# S10_A17_OneUI9_R12 - S6 (R12.MiCR0.S6)
 
 Based on the upstream YuROM Ultra V35 R37 **r12** package for SM-G973F (beyond1lte), Android 17 / One UI 9.
 This build keeps the upstream r12 base and adds our fixes on top.
