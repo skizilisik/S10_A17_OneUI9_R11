@@ -1,4 +1,4 @@
-# S10_A17_OneUI9_R11 - S6 (R12.MiCR0.S6)
+# S10_A17_OneUI9_R12 - S6 (R12.MiCR0.S6)
 
 Based on the upstream YuROM Ultra V35 R37 **r12** package for SM-G973F (beyond1lte), Android 17 / One UI 9.
 System image: 5,855,494,144 B, sha256 `6025e2d7f394eaa354b6765aa3060211c83795721d870679cee321d0239691b0`
