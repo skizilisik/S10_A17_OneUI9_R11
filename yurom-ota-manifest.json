@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": 1798055659,
+  "generated_utc": 1798109703,
   "devices": {
     "SM-G973F": {
       "codename": "beyond1lte",
@@ -412,69 +412,78 @@
           "security_patch": "2026-08-05",
           "format_data_required": true,
           "ors_post_wipe_cache": true,
-          "installer_file": "YuROM_Ultra_V35_R37_SM-G973F_r12_INSTALLER.zip",
+          "installer_file": "MiCR0_Ultra_SM-G973F_r12_S7_INSTALLER.zip",
           "files": [
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_INSTALLER.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_INSTALLER.zip",
               "role": "installer",
-              "bytes": 273458,
-              "sha256": "517f75c7d29ddef02d7b2255f0191c05356e4c10d2b9343feb5d0f899c61246e",
+              "bytes": 271050,
+              "sha256": "9545ce1ebc44028df2978d4e8ac157118a8150fecb53446392509498e38b0fee",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_INSTALLER.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_INSTALLER.zip"
               ]
             },
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_1of6.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_1of7.zip",
               "role": "data_part",
-              "bytes": 899641745,
-              "sha256": "2128c753b95782c352ab07f9e777656443b50c54daf3721508ac77791c240710",
+              "bytes": 898860141,
+              "sha256": "0c3d7f82d568e1802d80fef063dc5f889ea75547dd9df8b54779cbc765f0632d",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_1of6.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_1of7.zip"
               ]
             },
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_2of6.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_2of7.zip",
               "role": "data_part",
-              "bytes": 911674247,
-              "sha256": "976e08cac72419041e3bf2c5c606faf40bd7290f8baa40fd9d331069459fa44d",
+              "bytes": 911514813,
+              "sha256": "cf1abcc80d2ae4101d229e643c02699f5c184a17b276a71da790899c36b71b05",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_2of6.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_2of7.zip"
               ]
             },
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_3of6.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_3of7.zip",
               "role": "data_part",
-              "bytes": 953369793,
-              "sha256": "3185c495d87d19149388ea6a8238909a8da085db7ec673b6fbbba76f5a68d845",
+              "bytes": 952986754,
+              "sha256": "c9caef72ace814728a35fbca05107ff955a76fb15b6066150fcfd7fb6c5d938c",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_3of6.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_3of7.zip"
               ]
             },
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_4of6.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_4of7.zip",
               "role": "data_part",
-              "bytes": 901084868,
-              "sha256": "7cc0b8203df448002343ef253f15deec33447266d194a3bb0b8909cf87a83dfa",
+              "bytes": 900619005,
+              "sha256": "cc07e66a2065ba4d4bd2af0a39a022af0bad81dbd809698127e40cb9d5329cc4",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_4of6.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_4of7.zip"
               ]
             },
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_5of6.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_5of7.zip",
               "role": "data_part",
-              "bytes": 1518670755,
-              "sha256": "ffbd5eda0f77e99b4a69e56b8954897d15953f427f2e931a8af24ab4446b8b62",
+              "bytes": 874312948,
+              "sha256": "86e69f25c7b4ceacbcdeca8fce6b9b9853bbe1225f2dab25dcb94700254a6b4a",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_5of6.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_5of7.zip"
               ]
             },
             {
-              "name": "YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_6of6.zip",
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_6of7.zip",
+              "role": "data_part",
+              "bytes": 643601198,
+              "sha256": "9c4d83f3e81b600676264fa2ca9969778232176fae0294161e893c07e8f4be3b",
+              "urls": [
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_6of7.zip"
+              ]
+            },
+            {
+              "name": "MiCR0_Ultra_SM-G973F_r12_S7_DATA_7of7.zip",
               "role": "data_part",
               "bytes": 576839993,
               "sha256": "7e732217f7e4b115d7fbb245ac1caba198b9c3d89b0074afe026e66f07b9bd11",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/YuROM_Ultra_V35_R37_SM-G973F_r12_DATA_6of6.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S7/MiCR0_Ultra_SM-G973F_r12_S7_DATA_7of7.zip"
               ]
             }
           ]
